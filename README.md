@@ -4,7 +4,7 @@
 
 ## Sobre mim
 
-Olá, eu sou **Felipe Dellarosa**, vibe coder! 🤖 Uso IA para tirar ideias do papel e transformar em sites, automações e o que mais der na telha. Curto testar ferramentas novas e aprender construindo.
+Olá, eu sou **Felipe Dellarosa**, vibe coder! Uso IA para tirar ideias do papel e transformar em sites, automações e o que mais der na telha. Curto testar ferramentas novas e aprender construindo.
 
 ## Estatísticas
 
