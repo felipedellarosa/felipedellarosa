@@ -4,7 +4,7 @@
 
 ## Sobre mim
 
-Olá, eu sou **Felipe Dellarosa**! Desenvolvo para a web com foco em soluções práticas e interfaces responsivas. Também crio automações em Python, trabalho com manipulação de dados e faço integração com APIs.
+Olá, eu sou **Felipe Dellarosa**, vibe coder! 🤖 Uso IA para tirar ideias do papel e transformar em sites, automações e o que mais der na telha. Curto testar ferramentas novas e aprender construindo.
 
 ## Estatísticas
 
