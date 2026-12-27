@@ -17,6 +17,7 @@ Olá, eu sou **Felipe Dellarosa**, vibe coder! Uso IA para tirar ideias do papel
 
 <!-- projetos:inicio -->
 <p>
+  <a href="https://github.com/felipedellarosa/minhas-financas"><img src="https://raw.githubusercontent.com/felipedellarosa/felipedellarosa/output/projeto-minhas-financas.svg" alt="minhas-financas" width="340"></a>
   <a href="https://github.com/felipedellarosa/auto-python"><img src="https://raw.githubusercontent.com/felipedellarosa/felipedellarosa/output/projeto-auto-python.svg" alt="auto-python" width="340"></a>
   <a href="https://github.com/felipedellarosa/youtube-playlist-viewer"><img src="https://raw.githubusercontent.com/felipedellarosa/felipedellarosa/output/projeto-youtube-playlist-viewer.svg" alt="youtube-playlist-viewer" width="340"></a>
   <a href="https://github.com/felipedellarosa/Portifolio-pessoal"><img src="https://raw.githubusercontent.com/felipedellarosa/felipedellarosa/output/projeto-Portifolio-pessoal.svg" alt="Portifolio-pessoal" width="340"></a>
