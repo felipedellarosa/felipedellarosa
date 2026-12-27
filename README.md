@@ -9,9 +9,20 @@ Olá, eu sou **Felipe Dellarosa**, vibe coder! Uso IA para tirar ideias do papel
 ## Estatísticas
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=felipedellarosa&show_icons=true&theme=dark&locale=pt-br" alt="Estatísticas do GitHub" height="180">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipedellarosa&layout=compact&theme=dark&locale=pt-br" alt="Linguagens mais usadas" height="180">
+  <img src="https://raw.githubusercontent.com/felipedellarosa/felipedellarosa/output/estatisticas.svg" alt="Estatísticas do GitHub" width="340">
+  <img src="https://raw.githubusercontent.com/felipedellarosa/felipedellarosa/output/linguagens.svg" alt="Linguagens mais usadas" width="340">
 </p>
+
+## Projetos
+
+<!-- projetos:inicio -->
+<p>
+  <a href="https://github.com/felipedellarosa/minhas-financas"><img src="https://raw.githubusercontent.com/felipedellarosa/felipedellarosa/output/projeto-minhas-financas.svg" alt="minhas-financas" width="340"></a>
+  <a href="https://github.com/felipedellarosa/auto-python"><img src="https://raw.githubusercontent.com/felipedellarosa/felipedellarosa/output/projeto-auto-python.svg" alt="auto-python" width="340"></a>
+  <a href="https://github.com/felipedellarosa/youtube-playlist-viewer"><img src="https://raw.githubusercontent.com/felipedellarosa/felipedellarosa/output/projeto-youtube-playlist-viewer.svg" alt="youtube-playlist-viewer" width="340"></a>
+  <a href="https://github.com/felipedellarosa/Portifolio-pessoal"><img src="https://raw.githubusercontent.com/felipedellarosa/felipedellarosa/output/projeto-Portifolio-pessoal.svg" alt="Portifolio-pessoal" width="340"></a>
+</p>
+<!-- projetos:fim -->
 
 ## Habilidades
 
