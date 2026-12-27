@@ -1,8 +1,8 @@
-name: Cobrinha
+name: Atualiza o perfil
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -10,23 +10,36 @@ on:
 permissions:
   contents: write
 
+concurrency: perfil
+
 jobs:
-  snake:
+  perfil:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
-      - name: Publica na branch output
+      - name: Gera cartões e lista de projetos
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          node perfil.mjs
+      - name: Publica as imagens na branch output
         env:
           TOKEN: ${{ github.token }}
         run: |
           cd dist
           git init -q -b output
-          git add snake.svg snake-dark.svg
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Atualiza a cobrinha"
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Atualiza as imagens do perfil"
           git push -qf "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" output
+      - name: Publica o README se a lista mudou
+        run: |
+          git diff --quiet README.md && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Atualiza a lista de projetos" README.md
+          git push -q
